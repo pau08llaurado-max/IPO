@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<title>App Motivació Escolar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🎓 App Motivació Escolar</h1>
+</header>
+
+<nav>
+<button onclick="mostrar('inici')">🏠 Inici</button>
+<button onclick="mostrar('perfil')">👤 Perfil</button>
+<button onclick="mostrar('professor')">👨‍🏫 Professor</button>
+<button onclick="mostrar('recompenses')">🎁 Recompenses</button>
+<button onclick="mostrar('ranking')">🏆 Ranking</button>
+<button onclick="mostrar('rubrica')">📋 Rúbrica</button>
+</nav>
+
+<main>
+
+<section id="inici" class="pagina">
+<h2>Benvingut</h2>
+<p>Aquesta app motiva els alumnes amb punts i recompenses.</p>
+<button class="principal" onclick="mostrar('perfil')">Veure alumnes</button>
+</section>
+
+<section id="perfil" class="pagina">
+
+<h2>Perfil Alumne</h2>
+
+<select id="selectorAlumne" onchange="canviarAlumne()">
+<option value="0">Jose Pardo</option>
+<option value="1">Pau Llauradó</option>
+<option value="2">Aida Roige</option>
+<option value="3">Jaume Ramos</option>
+<option value="4">Jesus Ferré</option>
+</select>
+
+<div class="avatar" id="avatar"></div>
+
+<div class="card">
+<h3>Punts</h3>
+<p id="punts"></p>
+
+<div class="barra">
+<div id="progres"></div>
+</div>
+
+</div>
+
+<div class="card">
+<h3>Nivell</h3>
+<p id="nivell"></p>
+</div>
+
+<div class="card">
+<h3>Tasques completades</h3>
+<ul id="tasques"></ul>
+</div>
+
+</section>
+
+<section id="professor" class="pagina">
+
+<h2>👨‍🏫 Profesor Andrew de Videojocs</h2>
+
+<select id="selectorProfessor">
+<option value="0">Jose Pardo</option>
+<option value="1">Pau Llauradó</option>
+<option value="2">Aida Roige</option>
+<option value="3">Jaume Ramos</option>
+<option value="4">Jesus Ferré</option>
+</select>
+
+<br><br>
+
+<button class="principal" onclick="donarPunts()">Donar 10 punts</button>
+<button onclick="afegirTasca()">Afegir tasca</button>
+
+</section>
+
+<section id="recompenses" class="pagina">
+
+<h2>Recompenses</h2>
+
+<div class="grid">
+
+<div class="reward">
+<h3>Escollir seient</h3>
+<p>50 punts</p>
+<button onclick="canviar(50)">Canviar</button>
+</div>
+
+<div class="reward">
+<h3>5 minuts extra descans</h3>
+<p>100 punts</p>
+<button onclick="canviar(100)">Canviar</button>
+</div>
+
+<div class="reward">
+<h3>No fer una tasca</h3>
+<p>200 punts</p>
+<button onclick="canviar(200)">Canviar</button>
+</div>
+
+</div>
+
+</section>
+
+<section id="ranking" class="pagina">
+
+<h2>🏆 Ranking alumnes</h2>
+<ul id="rankingLlista"></ul>
+
+</section>
+
+<section id="rubrica" class="pagina">
+
+<h2>📋 Rúbrica de punts</h2>
+
+<div class="card">
+
+<ul class="rubrica">
+
+<li>⏰ Arribar puntual → <b>+5 punts</b></li>
+<li>📚 Fer la tasca → <b>+10 punts</b></li>
+<li>🙋 Participar a classe → <b>+5 punts</b></li>
+<li>🤝 Ajudar un company → <b>+5 punts</b></li>
+<li>🎮 Completar repte especial → <b>+20 punts</b></li>
+<li>⚠️ Molestar a classe → <b>-5 punts</b></li>
+
+</ul>
+
+</div>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
